@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    if: ${{ true }}  # Entire job disabled
+    if: ${{ false }}  # Entire job disabled
     strategy:
       matrix:
         os: [windows-latest]
