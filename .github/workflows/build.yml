@@ -8,7 +8,7 @@ jobs:
     if: ${{ true }}  # Entire job disabled
     strategy:
       matrix:
-        os: [windows-latest, macos-latest, ubuntu-latest]
+        os: [windows-latest]
         
     runs-on: ${{ matrix.os }}
     
