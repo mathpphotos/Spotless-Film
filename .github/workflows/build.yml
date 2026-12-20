@@ -5,10 +5,10 @@ on:
 
 jobs:
   build:
-    if: ${{ false }}  # Entire job disabled
+    if: ${{ true }}  # Entire job disabled
     strategy:
       matrix:
-        os: [windows-latest, macos-latest, ubuntu-latest]
+        os: [windows-latest]
         
     runs-on: ${{ matrix.os }}
     
